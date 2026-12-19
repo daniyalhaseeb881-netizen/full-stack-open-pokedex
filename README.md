@@ -1,15 +1,10 @@
-# Full Stack open CI/CD
+# Full Stack Open Pokedex (CI/CD)
 
-This repository is used for the CI/CD module of the Full stack open course
+Repository for Full Stack Open Part 11 (Continuous Integration) exercises.
 
-Fork the repository to complete course exercises
-
-## Commands
-
-Start by running `npm install` inside the project folder
-
-`npm start` to run the webpack dev server
-`npm test` to run tests
-`npm run eslint` to run eslint
-`npm run build` to make a production build
-`npm run start-prod` to run your production build
+## Live Deployments & Repositories
+- **Deployed Pokedex:** https://full-stack-open-pokedex-psi.vercel.app
+- **CI/CD App Repository (Exercises 21–22):** https://github.com/daniyalhaseeb881-netizen/bloglist-cicd
+- **Deployed Bloglist Backend:** https://bloglist-backend-ashy.vercel.app/api/blogs
+- **Deployed Bloglist Frontend:** https://bloglist-frontend.vercel.app
+- **Branch Protection Pull Request (Exercise 22):** https://github.com/daniyalhaseeb881-netizen/bloglist-cicd/pull/1
